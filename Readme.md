@@ -1,7 +1,7 @@
 # NoaxVM
 
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://travis-ci.org)
-[![License](https://img.shields.io/github/license/EnderSlain/NoaxVM)](https://opensource.org/license/gpl-3-0)
+[![License](https://img.shields.io/github/license/Cvag06/NoaxVM)](https://opensource.org/license/gpl-3-0)
 
 NoaxVM is a Virtual Machine Manager designed for high performance, customizability, and security. It can run on both Windows and Linux platforms.
 
@@ -28,7 +28,7 @@ NoaxVM is developed using C++ and Rust.
 to download the repostiory, clone the respository:
 
 ```bash
-git clone https://github.com/EnderSlain/NoaxVM.git
+git clone https://github.com/Cvag06/NoaxVM.git
 cd NoaxVM
 ```
 
