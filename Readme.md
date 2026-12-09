@@ -6,7 +6,7 @@
 NoaxVM is a Virtual Machine Manager designed for high performance, customizability, and security. It can run on both Windows and Linux platforms.
 
 
-![Image](https://github.com/user-attachments/assets/f92cb2ad-abea-41ec-950d-0d1710e00b0f)
+![Image](https://github.com/Cvag06/NoaxVM/blob/8bcf6245bed54530b8da8a2704d6a071dd31a793/Preview.png)
 
 
 ## Installation
